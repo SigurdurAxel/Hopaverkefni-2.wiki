@@ -1,9 +1,14 @@
 Welcome to the Hopaverkefni-2 wiki!
 
-Verkefna skipting fyrsti tími:
+Verkefna skipti:
 
+fyrsti tími:  
 Sigurður - Byrjar á síðunni  
-Hrannar - Byrjar að afla upplýsingar um leikinn og skrifar smá  
+Hrannar - Byrjar að afla upplýsingar um leikinn og skrifar smá 
+
+tími 2:  
+Sigurður - Heldur áfram að vinna í síðunni
+Hrannar - Klárar að skrifa um Battlefield og byrjar á Darksouls III
 
 Heimildir:
 
