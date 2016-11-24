@@ -24,3 +24,4 @@ https://www.battlefield.com/games
 http://darksouls3.wiki.fextralife.com/Dark+Souls+3 - Umleikinn og gameplay <br>
 http://darksouls3.wiki.fextralife.com/Lore - Söguþráður <br>
 http://darksouls3.wiki.fextralife.com/Weapons - Vopn <br>
+http://www.strawpoll.me/7287880/r - Meðal aldur <br>
