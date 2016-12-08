@@ -10,6 +10,11 @@ tími 2:
 Sigurður - Heldur áfram að vinna í síðunni
 Hrannar - Klárar að skrifa um Battlefield og byrjar á Darksouls III
 
+tími 3:
+Sigurður - Heldur áfram með síðuna
+Hrannar - Klárar að skrifa um Dark Souls III
+Báðir - Finna út hvernig maður gerir slideshow
+
 #Heimildir:
 
 #Battlefield
